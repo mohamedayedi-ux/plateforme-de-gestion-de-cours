@@ -1,0 +1,48 @@
+export enum UserRole {
+    STUDENT = 'STUDENT',
+    TEACHER = 'TEACHER',
+    ADMIN = 'ADMIN',
+}
+
+export enum CourseRole {
+    STUDENT = 'STUDENT',
+    TEACHER = 'TEACHER',
+    OWNER = 'OWNER',
+}
+
+export enum ContentType {
+    ANNOUNCEMENT = 'ANNOUNCEMENT',
+    COURSEWORK = 'COURSEWORK',
+    MATERIAL = 'MATERIAL',
+}
+
+export enum SummaryStatus {
+    DRAFT = 'DRAFT',
+    REVIEWED = 'REVIEWED',
+    APPROVED = 'APPROVED',
+}
+
+export enum SummaryScope {
+    COURSE = 'COURSE',
+    WEEK = 'WEEK',
+    TOPIC = 'TOPIC',
+}
+
+export enum EventType {
+    CONTENT_ADDED = 'CONTENT_ADDED',
+    CONTENT_UPDATED = 'CONTENT_UPDATED',
+    SUMMARY_GENERATED = 'SUMMARY_GENERATED',
+    SUMMARY_APPROVED = 'SUMMARY_APPROVED',
+    PDF_GENERATED = 'PDF_GENERATED',
+    SYNC_STARTED = 'SYNC_STARTED',
+    SYNC_COMPLETED = 'SYNC_COMPLETED',
+    SYNC_FAILED = 'SYNC_FAILED',
+}
+
+export enum NotificationType {
+    NEW_CONTENT = 'NEW_CONTENT',
+    PDF_GENERATED = 'PDF_GENERATED',
+    SUMMARY_VALIDATED = 'SUMMARY_VALIDATED',
+    COMMENT_ADDED = 'COMMENT_ADDED',
+    SYNC_COMPLETED = 'SYNC_COMPLETED',
+}

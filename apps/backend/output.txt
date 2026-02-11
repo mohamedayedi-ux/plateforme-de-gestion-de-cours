@@ -1,0 +1,31 @@
+Environment variables loaded from .env
+Prisma schema loaded from prisma\schema.prisma
+
+Error: Prisma schema validation - (validate wasm)
+Error code: P1012
+[1;91merror[0m: [1mError validating field `materials` in model `ContentItem`: Field `materials` in model `ContentItem` can't be of type Json. The current connector does not support the Json type.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:94[0m
+[1;94m   | [0m
+[1;94m93 | [0m  body          String?    
+[1;94m94 | [0m  [1;91mmaterials     Json?[0m
+[1;94m95 | [0m  dueDate       DateTime?
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating field `quizJson` in model `Summary`: Field `quizJson` in model `Summary` can't be of type Json. The current connector does not support the Json type.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:122[0m
+[1;94m   | [0m
+[1;94m121 | [0m  keywords         String
+[1;94m122 | [0m  [1;91mquizJson         Json?[0m
+[1;94m123 | [0m  version          Int           @default(1)
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating field `payload` in model `Event`: Field `payload` in model `Event` can't be of type Json. The current connector does not support the Json type.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:176[0m
+[1;94m   | [0m
+[1;94m175 | [0m  type      String
+[1;94m176 | [0m  [1;91mpayload   Json[0m
+[1;94m177 | [0m  createdAt DateTime  @default(now())
+[1;94m   | [0m
+
+Validation Error Count: 3
+[Context: validate]
+
+Prisma CLI Version : 5.22.0
